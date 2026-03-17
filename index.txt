@@ -1,0 +1,250 @@
+vCard - Personal Portfolio
+
+# sidebar
+
+alt = Jasmail Malh 
+Jasmail Malh 
+Web developer
+
+Show Contacts
+
+Email
+jasmailmalh13@gmail.com
+
+Phone
++91 9888-561322
+
+Birthday
+December 03, 1997
+
+Location
+Amritsar 143001  Punjab ,India 
+
+# navbar
+
+About
+Resume
+Portfolio
+Blog
+Contact
+
+# about
+
+About me
+
+Web developer with strong developing and designing user interfaces, testing, debugging, and management skills. Proven ability in optimizing web functionalities that improve data retrieval and workflow efficiencies.
+## service
+
+What i'm doing
+
+alt = design icon
+Web design
+The most modern and high-quality design made at a professional level.
+
+alt = Web development icon
+Web development
+High-quality development of sites at the professional level.
+
+alt = mobile app icon
+Mobile apps
+Professional development of applications for iOS and Android.
+
+alt = camera icon
+Photography
+I make high-quality photos of any category at a professional level.
+
+
+## testimonials
+
+Testimonials
+
+alt = Daniel lewis
+Daniel lewis
+Richard was hired to create a corporate identity. We were very pleased with the work done. She has a lot of experience and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+
+alt = Jessica miller
+Jessica miller
+Richard was hired to create a corporate identity. We were very pleased with the work done. She has a lot of experience and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+
+alt = Emily evans
+Emily evans
+Richard was hired to create a corporate identity. We were very pleased with the work done. She has a lot of experience and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+
+alt = Henry william
+Henry william
+Richard was hired to create a corporate identity. We were very pleased with the work done. She has a lot of experience and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+
+
+## clients
+
+Clients
+
+alt = client logo
+
+
+
+# resume
+
+Resume
+
+Education
+
+Guru Nanak Dev Engineering College, LudhianaGuru Nanak Dev Engineering College, Ludhiana
+Master of Computer Applications - MCA,  Aug 2019 - Dec 2020
+Grade: A
+
+GTech Educare Pvt.Ltd Ludhiana, PunjabGTech Educare Pvt.Ltd Ludhiana, Punjab
+The 6 Months Industrial Training in PHP Ludhiana The 6 Months Industrial Training in PHP Ludhiana Feb 2021 - Aug 2021Feb 2021 - Aug 2021
+
+ Grade: A
+
+
+Punjab Technical University, JalandharPunjab Technical University, Jalandhar
+Bachelor of computer applications , Information TechnologyBachelor of computer applications , Information Technology Jul 2016 - May 2019Jul 2016 - May 2019
+ Grade: A
+
+Experience
+
+
+Computer Programmer
+SGPC · Full-timeSGPC · Full-time Nov 2022 - Present · 3 yrs 5 mosNov 2022 to Present · 3 yrs 5 mos Amritsar, Punjab, India
+
+
+Software DeveloperSoftware Developer
+CT University · Full-timeCT University · Full-time Jan 2022 - Nov 2022 · 11 mosJan 2022 to Nov 2022 · 11 mos Ludhiana, Punjab, India
+Web designer
+2010 — 2013
+
+
+
+Professional developmentProfessional development
+Career BreakCareer Break Feb 2021 - Feb 2021 · 1 moFeb 2021 to Feb 2021 · 1 mo Guru Nanak Dev Engineering College Ludhiana Guru Nanak Dev Engineering College Ludhiana 
+
+I did Participation in Student Development Programme on Enhancing Students ' Employability through Interdisciplinary Engagement Sponsered by TEQIP III a World bank Aided Project through MHRD,Govt.of India dated 1st February to 13th February,2021.
+
+Professional developmentProfessional development
+Career BreakCareer Break Sep 2018 - Sep 2018 · 1 moSep 2018 to Sep 2018 · 1 mo Ludhiana group of colleges Chaukimann 
+ Ludhiana group of colleges Chaukimann Ludhiana group of colleges Chaukimann 
+
+        I Participated in a Workshop on DIGITAL MARKETING on 28/9/2018 at Ludhiana Group of Colleges, Chaukimann
+
+Professional developmentProfessional development
+ Science & technology Entrepreneurs' Park Guru nanak Dev Engineering College Ludhiana Science & technology Entrepreneurs' Park Guru nanak Dev Engineering College Ludhiana 
+
+        I attended a Programme of 3 Days in Entrepreneurship Awareness Conducted by STEP From ( 7/3/2018 ) to ( 9/3/2018 ) at STEP- GNDEC
+
+My skills
+
+Web design
+80%
+Graphic design
+70%
+WordPress
+80%
+
+
+
+# portfolio
+
+Portfolio
+
+All
+Web design
+Web development
+
+Select category
+All
+Web design
+Web development
+
+alt = finance
+Finance
+Web development
+
+alt = orizon
+Orizon
+Web development
+
+alt = fundo
+Fundo
+Web design
+
+alt = brawlhalla
+Brawlhalla
+Applications
+
+alt = dsm.
+DSM.
+Web design
+
+alt = metaspark
+MetaSpark
+Web design
+
+alt = summary
+Summary
+Web development
+
+alt = task manager
+Task Manager
+Applications
+
+alt = arrival
+Arrival
+Web development
+
+
+
+# blog
+
+Blog
+
+alt = Design conferences in 2022
+Design
+Fab 23, 2022
+Design conferences in 2022
+Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
+
+alt = Best fonts every designer
+Design
+Fab 23, 2022
+Best fonts every designer
+Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
+
+alt = Design digest #80
+Design
+Fab 23, 2022
+Design digest #80
+Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
+
+alt = UI interactions of the week
+Design
+Fab 23, 2022
+UI interactions of the week
+Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
+
+alt = The forgotten art of spacing
+Design
+Fab 23, 2022
+The Forgotten Art Of Spacing
+Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+alt = Design digest #79
+Design
+Fab 23, 2022
+Design Digest #79
+Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
+
+
+
+# contact
+
+Contact
+
+Contact Form
+
+Full name  -  jasmail singh 
+Email address
+Your Message
+
+Send Message
